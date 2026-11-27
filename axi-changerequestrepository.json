@@ -15,6 +15,21 @@
         "03"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Change Request 04",
+      "ProductDescription": "This is cr4",
+      "ProductVersion": "1",
+      "ProductAuthor": "dhanya",
+      "ProductCreatedOn": "2026-11-27T14:15:30Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Change",
+        "Request",
+        "04"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
